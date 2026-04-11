@@ -17,7 +17,7 @@ export const HERO_CONTENT = {
     3. Upload your main photo there and name it 'hero.jpg'.
     4. If you use a different name or format (like .png), change 'hero.jpg' below to match.
   */
-  image:"/public/images/hero.jpg"
+  image:"/images/hero.jpg"
 };
 
 export const ABOUT_CONTENT = {
@@ -36,7 +36,7 @@ export const PROJECTS = [
       2. Upload your project screenshot there.
       3. Name it 'netflix.jpg' OR change the name below to match your file.
     */
-    image:"/public/images/netflix.jpg",
+    image:"/images/netflix.jpg",
     tags: ["React", "Firebase", "TMDB API"],
     link: "#",
     github: "https://github.com/Samra-shafiq",
@@ -52,7 +52,7 @@ export const PROJECTS = [
     /* 
       Upload to 'public/images/projects/' and name it 'quiz.jpg'
     */
-    image:"/public/images/quiz.jpg",
+    image:"/images/quiz.jpg",
     tags: ["Flutter", "Dart", "UI/UX"],
     link: "#",
     github: "https://github.com/Samra-shafiq",
@@ -68,7 +68,7 @@ export const PROJECTS = [
     /* 
       Upload to 'public/images/projects/' and name it 'calculator.jpg'
     */
-    image: "/public/images/calculator.jpg",
+    image: "/images/calculator.jpg",
     tags: ["JavaScript", "CSS", "HTML"],
     link: "#",
     github: "https://github.com/Samra-shafiq",
@@ -84,7 +84,7 @@ export const PROJECTS = [
     /* 
       Upload to 'public/images/projects/' and name it 'pomodoro.jpg'
     */
-    image: "/public/images/pomodoro.jpg",
+    image: "/images/pomodoro.jpg",
     tags: ["React", "Context API", "Motion"],
     link: "#",
     github: "https://github.com/Samra-shafiq",
@@ -100,7 +100,7 @@ export const PROJECTS = [
     /* 
       Upload to 'public/images/projects/' and name it 'todo.jpg'
     */
-    image: "/public/images/todo.jpg",
+    image: "/images/todo.jpg",
     tags: ["React", "LocalStorage", "Tailwind"],
     link: "#",
     github: "https://github.com/Samra-shafiq",
